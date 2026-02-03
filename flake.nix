@@ -57,7 +57,7 @@
                 };
             };
             overlays.default = {
-                inherit (self.packages.${system}) gang-garrison-rs;
+                inherit (self.packages.${system}) pseudo;
             };
         });
 }
